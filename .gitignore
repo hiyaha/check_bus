@@ -1,0 +1,6 @@
+node_modules/
+last_state.json
+debug_page.txt
+debug_page.html
+debug_screenshot.png
+.env

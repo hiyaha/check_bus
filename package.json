@@ -1,0 +1,24 @@
+{
+  "name": "check_bus",
+  "version": "1.0.0",
+  "description": "バスのキャンセル待ち監視 & Discord通知ツール",
+  "main": "check_bus.js",
+  "scripts": {
+    "start": "node check_bus.js",
+    "check": "node check_bus.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hiyaha/check_bus.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/hiyaha/check_bus/issues"
+  },
+  "homepage": "https://github.com/hiyaha/check_bus#readme",
+  "dependencies": {
+    "playwright": "^1.61.1"
+  }
+}
